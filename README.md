@@ -206,4 +206,4 @@ Strict [Semantic Versioning](https://semver.org/). `azumi-live-ssr-framework = "
 
 ## License
 
-Dual-licensed: **AGPL-3.0-only** (open source) or **Commercial License** ([COMMERCIAL-LICENSE.md](COMMERCIAL-LICENSE.md)). By contributing, you agree to [CLA.md](CLA.md).
+Dual-licensed: **MIT** (open source) or **Commercial License** ([COMMERCIAL-LICENSE.md](COMMERCIAL-LICENSE.md)). By contributing, you agree to [CLA.md](CLA.md).
