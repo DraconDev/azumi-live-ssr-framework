@@ -207,3 +207,7 @@ Strict [Semantic Versioning](https://semver.org/). `azumi-live-ssr-framework = "
 ## License
 
 Dual-licensed: **MIT** (open source) or **Commercial License** ([COMMERCIAL-LICENSE.md](COMMERCIAL-LICENSE.md)). By contributing, you agree to [CLA.md](CLA.md).
+
+---
+
+More Rust crates and tools by Dracon: [dracon.uk/crates](https://dracon.uk/crates)
